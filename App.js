@@ -1,6 +1,6 @@
 // App.js
 import 'react-native-gesture-handler';
-import './src/api/initFirebase'; // ADD THIS LINE FIRST
+
 
 import React from 'react';
 import { StatusBar } from 'expo-status-bar';
